@@ -15,6 +15,6 @@ start_date = end_date - datetime.timedelta(days=30)
 #     )
 # print(stock.balanceSheet())
 
-fund = Funds("VTSAX", session=session)
-
-print(fund.nav(start_date, end_date))
+fund = Funds("0P000168Z7", session=session)
+fund.downloadDocument("fr","PRIIP KID","fr")
+#print(fund.nav(start_date, end_date))

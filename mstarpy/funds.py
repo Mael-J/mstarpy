@@ -239,7 +239,7 @@ class Funds(Security):
                          marketId:str,
                          documentType:str,
                          languageId:str,
-                         folderPath:str=".") -> dict:
+                         ) -> dict:
         
         """
         This function download documents.
@@ -248,7 +248,6 @@ class Funds(Security):
             marketId (str) : country available for the document, represented using two-letter codes
             documentType (str) : document to download
             languageId (str) : languages available for the document, represented using two-letter codes
-            folderPath (str) : folder path where to save the file 
         Raises:
             TypeError raised whenever the fund is not available in the marketId
 
@@ -316,25 +315,28 @@ class Funds(Security):
             
         url = f"https://global.morningstar.com/api/v1/{marketId}/investments/{self.asset_type}s/{self.code}/documents/_document"
 
-        params = { "documentId" : docId,
-                  "languageId" : documentLanguage}
+        params = { "documentID" : docId,
+                  "languageID" : documentLanguage,
+                  }
         
         headers = {"user-agent": random_user_agent()}
 
         response = self.session.get(
-            url, params=params, proxies=self.proxies
+            url, params=params, proxies=self.proxies, headers=headers
         )
 
         timestamp = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
         fileName = f"{documentType}-{self.code}-{docDate}-{timestamp}.pdf"
-        with open(f"{folderPath}/{fileName}", "wb") as f:
-            f.write(response.content)
+        #return file
+        if response.status_code == 200:
+            return {"status" : response.status_code, 
+                            "mesage" : "File downloaded", 
+                            "filename" : fileName,
+                            "content" : response.content}
+            
 
-
-        return {"status" : response.status_code, 
-                "mesage" : "File downloaded", 
-                "filename" : fileName,
-                "folder" : folderPath}
+        return {"status" : response.status_code,
+                "content" : response.text}
     
     def equityStyle(self,version:int=2) -> dict:
         """

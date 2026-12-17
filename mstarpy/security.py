@@ -123,7 +123,9 @@ class Security():
         
         if code_list:
             if itemRange < len(code_list):
+                print("Selected code from code_list:", code_list[itemRange])
                 self.code = code_list[itemRange]['value']["securityID"]
+                self.doc_code = code_list[itemRange]['value']["performanceID"]
                 if "name" in code_list[itemRange]['value']:
                     self.name = code_list[itemRange]['value']["name"]
                 else:
