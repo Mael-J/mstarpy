@@ -480,7 +480,7 @@ class Funds(Security):
             >>> Funds("myria").fixedIncomeStyleBoxHistory()
 
         """
-        return self.GetData("process/fixedIncomeStyleBoxHistory").json()
+        return self.GetData("process/fixedincomeStyleBoxHistory").json()
 
     def graphData(self) -> dict:
         """
