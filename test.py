@@ -80,7 +80,7 @@ def test_all_functions():
         "fund.feeMifid": lambda: fund_2.feeMifid(),
         "fund.financialMetrics": lambda: fund.financialMetrics(),
         "fund.fixedIncomeStyle": lambda: fund_2.fixedIncomeStyle(),
-        "fund.fixedincomeStyleBoxHistory": lambda: fund_2.fixedincomeStyleBoxHistory(),
+        "fund.fixedIncomeStyleBoxHistory": lambda: fund_2.fixedIncomeStyleBoxHistory(),
         "fund.getDocumentInformation": lambda: fund_2.getDocumentInformation("fr"),
         "fund.graphData": lambda: fund.graphData(),
         "fund.historicalData": lambda: fund.historicalData(),

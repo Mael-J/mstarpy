@@ -477,10 +477,10 @@ class Funds(Security):
             dict fixed income style
 
         Examples:
-            >>> Funds("myria").fixedincomeStyleBoxHistory()
+            >>> Funds("myria").fixedIncomeStyleBoxHistory()
 
         """
-        return self.GetData("process/fixedincomeStyleBoxHistory").json()
+        return self.GetData("process/fixedIncomeStyleBoxHistory").json()
 
     def graphData(self) -> dict:
         """
