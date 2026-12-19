@@ -469,7 +469,7 @@ class Funds(Security):
 
         return self.GetData("process/fixedIncomeStyle").json()
 
-    def fixedincomeStyleBoxHistory(self) -> dict:
+    def fixedIncomeStyleBoxHistory(self) -> dict:
         """
         This function retrieves the fixed income style history of the funds.
 
