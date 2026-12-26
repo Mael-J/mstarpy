@@ -286,6 +286,13 @@ The project is **open-source** and you can contribute on
 
 If you would like to support my work, you can [Buy me a Coffee](https://buymeacoffee.com/maeljourdain).
 
+# MStarpy in the World
+
+MStarpy powers several projects that make financial fund data more accessible.
+
+- **[MStarpy API](https://api.albertine.io/docs)**: Access fund data programmatically through a REST API using HTTP requests.
+- **[Albertine](https://albertine.io/fonds)**: Explore and compare investment funds through an intuitive web interface.
+
 # Disclaimer
 
 MStarpy is not affiliated to

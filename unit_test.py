@@ -17,8 +17,8 @@ start_date = end_date - datetime.timedelta(days=30)
 #     )
 # print(stock.balanceSheet())
 
-fund = Funds("LU1452411033", session=session)
-print(fund.fixedIncomeStyleBoxHistory())
+fund = Funds("IE00B5BMR087", session=session)
+print(fund.historicalData())
 
 # #fund.downloadDocument("fr","PRIIP KID","fr")
 # print(fund.nav(start_date, end_date))
