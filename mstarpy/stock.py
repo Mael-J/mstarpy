@@ -325,8 +325,6 @@ class Stock(Security):
         Args:
             period (str) : possible values are annual, quarterly
             reportType (str) : possible values are original, restated
-            export (bool) : if True, the file is downloaded in the folderPath
-            folderPath (str) : path to save the file if export is True
 
         Returns:
             dict with financial statement summary
